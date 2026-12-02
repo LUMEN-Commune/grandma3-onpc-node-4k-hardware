@@ -30,17 +30,24 @@
 
 ## 关键配件参数
 
-| 部件 | 工程型号 | 选购时核对的参数 | 淘宝型号搜索 |
-| --- | --- | --- | --- |
-| 市电电源模块（PSAC1） | 海凌科 HLK-30M12C | PCB 插装式 AC/DC 模块，额定输入 100–240 V AC，输出 12 V DC、2.5 A（30 W）。外形 57.5 × 33.5 × 23.8 mm。 | [HLK-30M12C](https://s.taobao.com/search?q=HLK-30M12C) |
-| 前面板液晶屏 | 绘晶 TFT39002C40-H | 3.9 英寸，480 × 128 像素，NV3047E 驱动，3 线 SPI 配置、18 位 RGB 显示接口。模组外形 103.20 × 34.85 mm，有效显示区 95.04 × 25.34 mm；V22 装配采用 3.50 mm 本体厚度。 | [TFT39002C40-H](https://s.taobao.com/search?q=TFT39002C40-H) |
-| 后面板网口（JLAN1） | Neutrik NE8FBH | 1 个带锁 etherCON / RJ45 母座，CAT5e，B 型面板开孔，水平焊接到 PCB，允许面板厚度最大 3 mm。板载 AR8031-AL1B-R PHY 支持 10/100/1000 Mbit/s。 | [NE8FBH](https://s.taobao.com/search?q=Neutrik%20NE8FBH) |
-| 网口隔离变压器（T1601） | G2423S | 单口 1000BASE-T 网络变压器，绕组比例 1CT:1CT，与 JLAN1 分开安装。 | [G2423S](https://s.taobao.com/search?q=G2423S) |
-| 前面板旋转编码器 | 福华 Forward DC12S，图号 DC12SV31D50K | 立式，带按压开关和共阳 RGB 灯；轴径 6 mm、18 齿，安装面至轴端 25.3 mm，本体 14 × 13.2 mm。尺寸、脚位及 LED 电气参数见下方原图。 | [福华 DC12S](https://s.taobao.com/search?q=Forward%20DC12S) |
+点击参数截图或 PDF 链接可查看完整说明书。
 
-器件资料：[海凌科电源模块](https://item.szlcsc.com/datasheet/HLK-30M12C/19363326.html) · [Neutrik 网口](https://www.neutrik.com/en/product/ne8fbh) · [G2423S 网络变压器](https://item.szlcsc.com/datasheet/G2423S/5712020.html) · [福华 DC12S 系列](https://www.fwd.com.tw/en/product.php?act=view&id=73)
+| 配件与型号 | 关键参数 | 说明书局部截图 |
+| --- | --- | --- |
+| **市电电源模块**<br>海凌科 HLK-30M12C | 额定输入 100–240 V AC，输出 12 V DC / 2.5 A（30 W）。<br>[完整 PDF · 13 页](./docs/datasheets/hilink-hlk-30m12c.pdf) · [淘宝搜索](https://s.taobao.com/search?q=HLK-30M12C) | <a href="./docs/datasheets/hilink-hlk-30m12c.pdf"><img src="./docs/datasheets/hilink-hlk-30m12c-excerpt.png" width="360" alt="海凌科 HLK-30M12C 说明书参数节选"></a> |
+| **前面板液晶屏**<br>绘晶 TFT39002C40-H | 3.9 英寸，480 × 128。外形 103.20 × 34.85 mm，有效显示区 95.04 × 25.34 mm。<br>[完整 PDF · 20 页](./docs/datasheets/huijing-tft39002c40-h.pdf) · [淘宝搜索](https://s.taobao.com/search?q=TFT39002C40-H) | <a href="./docs/datasheets/huijing-tft39002c40-h.pdf"><img src="./docs/datasheets/huijing-tft39002c40-h-excerpt.png" width="360" alt="绘晶 TFT39002C40-H 说明书参数节选"></a> |
+| **后面板网口**<br>Neutrik NE8FBH | 带锁 etherCON / RJ45 母座，CAT5e，B 型开孔，PCB 水平安装，面板最大厚度 3 mm。<br>[完整 PDF · 3 页](./docs/datasheets/neutrik-ne8fbh.pdf) · [淘宝搜索](https://s.taobao.com/search?q=Neutrik%20NE8FBH) | <a href="./docs/datasheets/neutrik-ne8fbh.pdf"><img src="./docs/datasheets/neutrik-ne8fbh-excerpt.png" width="360" alt="Neutrik NE8FBH 说明书参数节选"></a> |
+| **网口隔离变压器**<br>磁联达 G2423S | 单口千兆，绕组比例 1CT:1CT，与后面板网口分开安装。<br>[完整 PDF · 1 页](./docs/datasheets/cnd-tek-g2423s.pdf) · [淘宝搜索](https://s.taobao.com/search?q=G2423S) | <a href="./docs/datasheets/cnd-tek-g2423s.pdf"><img src="./docs/datasheets/cnd-tek-g2423s-excerpt.png" width="360" alt="磁联达 G2423S 说明书参数节选"></a> |
+| **前面板旋转编码器**<br>福华 DC12S | 立式带按压、共阳 RGB 灯，轴径 6 mm、18 齿。安装面至轴端 25.3 mm。<br>[完整 PDF · 2 页](./docs/datasheets/forward-dc12s-rev3-3.pdf) · [淘宝搜索](https://s.taobao.com/search?q=Forward%20DC12S) · [完整原图](./docs/images/08-forward-dc12s-encoder-drawing-rev3-3.jpg) | <a href="./docs/datasheets/forward-dc12s-rev3-3.pdf"><img src="./docs/datasheets/forward-dc12s-rev3-3-excerpt.png" width="360" alt="福华 DC12S 说明书参数节选"></a> |
 
-### 编码器原图与脚位
+<details>
+<summary>装配和接线参数</summary>
+
+- **电源模块**　PSAC1 为 PCB 插装件，外形 57.5 × 33.5 × 23.8 mm。
+- **显示屏**　NV3047E 驱动，3 线 SPI 配置、18 位 RGB 显示接口。V22 装配按本体厚度 3.50 mm 建模。
+- **网口**　JLAN1 搭配 T1601 隔离变压器与 AR8031-AL1B-R PHY。工程设计速率为 10/100/1000 Mbit/s。
+
+**编码器尺寸与脚位**
 
 福华量产图《DC12S－立式－三色 LED》，版次 3.3，图号为 **DC12SV31D50K-□□□**。图纸中的 18 齿指旋钮轴的机械齿形。尾码三格留空，每圈脉冲数和机械定位数均未标注。
 
@@ -51,9 +58,7 @@
 | RGB 灯脚位 | ① 红色阴极、② 绿色阴极、④ 蓝色阴极，⑤ 为三色公共阳极。PCB 孔位图按元件插入侧观察。 |
 | LED 正向电压 | 在 20 mA 测试条件下，红色最小／典型／最大值为 1.7／2.0／2.4 V；绿色和蓝色均为 2.7／3.3／3.7 V。见原图上半部分《LED-08》1.3 版。 |
 
-[查看完整分辨率原图](./docs/images/08-forward-dc12s-encoder-drawing-rev3-3.jpg)
-
-![福华 DC12S 编码器完整原图，上半部分为三色 LED 电气规格，下半部分为机械尺寸、安装孔和脚位](./docs/images/08-forward-dc12s-encoder-drawing-rev3-3.jpg)
+</details>
 
 ## 打开工程
 
