@@ -12,6 +12,14 @@
 | --- | --- |
 | ![8Port V22 外壳前右侧，可见前面板、顶盖和右侧板](./docs/images/02-node-8port-v22-silkscreen-side.png) | ![8Port V22 内部装配与接口安装位置](./docs/images/03-node-8port-v22-internal-assembly.png) |
 
+**外壳背面 · 接口与白色丝印**
+
+![8Port V22 外壳完整后视图，可见接口位置与后面板丝印](./docs/images/06-node-8port-v22-silkscreen-rear.png)
+
+**背面铭牌 · 丝印放大图**
+
+![背面铭牌丝印图样，含白色 LUMEN、TÜV、CE 和 Made in China](./docs/images/07-node-8port-v22-rear-nameplate-detail.png)
+
 **主板 PCB 布局**
 
 ![仓库所附硬件工程的主板 PCB 布局](./docs/images/04-onpc-node-mainboard-pcb-layout.webp)
