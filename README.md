@@ -28,6 +28,18 @@
 
 ![工作台上的主板与显示屏，屏幕显示 node-r4 和版本 2.5.1.1](./docs/images/05-onpc-node-prototype-power-on.jpg)
 
+## 关键配件参数
+
+| 部件 | 工程型号 | 选购时核对的参数 | 淘宝型号搜索 |
+| --- | --- | --- | --- |
+| 市电电源模块（PSAC1） | 海凌科 HLK-30M12C | PCB 插装式 AC/DC 模块，额定输入 100–240 V AC，输出 12 V DC、2.5 A（30 W）。外形 57.5 × 33.5 × 23.8 mm。 | [HLK-30M12C](https://s.taobao.com/search?q=HLK-30M12C) |
+| 前面板液晶屏 | 绘晶 TFT39002C40-H | 3.9 英寸，480 × 128 像素，NV3047E 驱动，3 线 SPI 配置、18 位 RGB 显示接口。模组外形 103.20 × 34.85 mm，有效显示区 95.04 × 25.34 mm；V22 装配采用 3.50 mm 本体厚度。 | [TFT39002C40-H](https://s.taobao.com/search?q=TFT39002C40-H) |
+| 后面板网口（JLAN1） | Neutrik NE8FBH | 1 个带锁 etherCON / RJ45 母座，CAT5e，B 型面板开孔，水平焊接到 PCB，允许面板厚度最大 3 mm。板载 AR8031-AL1B-R PHY 支持 10/100/1000 Mbit/s。 | [NE8FBH](https://s.taobao.com/search?q=Neutrik%20NE8FBH) |
+| 网口隔离变压器（T1601） | G2423S | 单口 1000BASE-T 网络变压器，绕组比例 1CT:1CT，与 JLAN1 分开安装。 | [G2423S](https://s.taobao.com/search?q=G2423S) |
+| 前面板旋转编码器 | 福华 Forward DC12S，图号 DC12SV31D50K | 立式，带按压开关和共阳 RGB 灯；轴径 6 mm、18 齿，安装面至轴端 25.3 mm，本体 14 × 13.2 mm。图纸未填写订货尾码，下单前需向卖家确认每圈脉冲数、定位数及完整料号。 | [福华 DC12S](https://s.taobao.com/search?q=Forward%20DC12S) |
+
+器件资料：[海凌科电源模块](https://item.szlcsc.com/datasheet/HLK-30M12C/19363326.html) · [Neutrik 网口](https://www.neutrik.com/en/product/ne8fbh) · [G2423S 网络变压器](https://item.szlcsc.com/datasheet/G2423S/5712020.html) · [福华 DC12S 系列](https://www.fwd.com.tw/en/product.php?act=view&id=73)
+
 ## 打开工程
 
 下载 [嘉立创 EDA 专业版工程](./复刻grandMA3%20onPC%204Port%20／%208Port%20Node%204k硬件.epro2)，在嘉立创 EDA 专业版中导入该文件，即可查看和编辑设计。
