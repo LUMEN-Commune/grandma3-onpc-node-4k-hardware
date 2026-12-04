@@ -28,6 +28,12 @@
 
 ![工作台上的主板与显示屏，屏幕显示 node-r4 和版本 2.5.1.1](./docs/images/05-onpc-node-prototype-power-on.jpg)
 
+## i.MX6 主板与核心板
+
+NODE 采用飞凌嵌入式 **FETMX6Q-C** 核心板，属于 FETMX6X-C 系列。项目实机使用 NXP i.MX6Quad 四核 Cortex-A9、1 GB DDR3 和 8 GB eMMC，在核心板上运行 Linux 和 NODE 程序。核心板尺寸为 70 × 40 mm，通过四组 80 针板对板连接器接入 NODE 自制载板。
+
+[飞凌官方产品页](https://www.forlinx.com/product/imx6q-30.mhtml) · [FETMX6X-C 系列完整规格书（PDF）](https://www.forlinx.com/activity/FETMX6Q-C_FETMX6DL-C_Product_spec.pdf)
+
 ## 关键配件参数
 
 点击参数截图或 PDF 链接可查看完整说明书。
@@ -71,3 +77,7 @@
 ## 开源许可
 
 本项目的硬件设计源文件采用 [CERN-OHL-S-2.0](./LICENSE)。分发修改后的设计时，请保留原有声明，注明修改日期和内容，并按许可证提供修改后的源文件。分发基于该设计制作的硬件时，请向接收者提供完整源文件或其获取地址。
+
+## 交流群
+
+[加入流民公社 Telegram 交流群](https://t.me/+mGVyv-TOj7k0YjM1)
