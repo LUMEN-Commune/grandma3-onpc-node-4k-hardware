@@ -28,6 +28,12 @@
 
 ![工作台上的主板与显示屏，屏幕显示 node-r4 和版本 2.5.1.1](./docs/images/05-onpc-node-prototype-power-on.jpg)
 
+## Node 联机实测
+
+grandMA3 onPC 2.5.1.1 的 Network 页面显示，`node-r4` 已加入会话，设备类型为 `onPC8Port`，状态为 `Connected`。
+
+![grandMA3 onPC 网络列表中已连接的 node-r4](./docs/images/09-onpc-node-network-connected.jpg)
+
 ## i.MX6 主板与核心板
 
 NODE 采用飞凌嵌入式 **FETMX6Q-C** 核心板，属于 FETMX6X-C 系列。项目实机使用 NXP i.MX6Quad 四核 Cortex-A9、1 GB DDR3 和 8 GB eMMC，在核心板上运行 Linux 和 NODE 程序。核心板尺寸为 70 × 40 mm，通过四组 80 针板对板连接器接入 NODE 自制载板。
@@ -77,12 +83,6 @@ NODE 采用飞凌嵌入式 **FETMX6Q-C** 核心板，属于 FETMX6X-C 系列。�
 ## 开源许可
 
 本项目的硬件设计源文件采用 [CERN-OHL-S-2.0](./LICENSE)。分发修改后的设计时，请保留原有声明，注明修改日期和内容，并按许可证提供修改后的源文件。分发基于该设计制作的硬件时，请向接收者提供完整源文件或其获取地址。
-
-## Node 联机实测
-
-grandMA3 onPC 2.5.1.1 的 Network 页面显示，`node-r4` 已加入会话，设备类型为 `onPC8Port`，状态为 `Connected`。
-
-![grandMA3 onPC 网络列表中已连接的 node-r4](./docs/images/09-onpc-node-network-connected.jpg)
 
 ## 交流群
 
