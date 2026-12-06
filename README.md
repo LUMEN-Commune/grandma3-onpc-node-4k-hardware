@@ -81,3 +81,9 @@ NODE 采用飞凌嵌入式 **FETMX6Q-C** 核心板，属于 FETMX6X-C 系列。�
 ## 交流群
 
 [加入流民公社 Telegram 交流群](https://t.me/+mGVyv-TOj7k0YjM1)
+
+## Node 联机实测
+
+grandMA3 onPC 2.5.1.1 的 Network 页面显示，`node-r4` 已加入会话，设备类型为 `onPC8Port`，状态为 `Connected`。
+
+![grandMA3 onPC 网络列表中已连接的 node-r4](./docs/images/09-onpc-node-network-connected.jpg)
