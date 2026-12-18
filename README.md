@@ -2,6 +2,12 @@
 
 本仓库收录 grandMA3 onPC 4Port / 8Port Node 4k 的 PCB 硬件复刻工程，由 LUMEN-Commune 发布。
 
+## 2026-12-18 更新 · 新增 TPM 认证模块
+
+NODE 主板新增**英飞凌 SLB9670 TPM 2.0 认证模块**，用于后续软件验证与数据写入。模块通过 ECSPI2 的 CS0 连接核心板，已完成布局和布线。主板严格 DRC 为 0 项，实板通信及软件验证待测。
+
+[打开含 TPM 的主板和编码器工程](./复刻grandMA3%20onPC%204Port%20／%208Port%20Node%204k硬件.epro2) · [查看第 35 页原理图、接线和文件校验值](./docs/updates/2026-12-18-node-tpm.md)
+
 ## 2026-12-12 更新 · 8Port V24 外壳与配套 PCB
 
 主板按实板厚度 **1.60 mm** 校正装配高度。DMX 5–8 附属板的四个安装孔改为 **Ø3.20 mm**，孔中心距 **102 × 48 mm**。底壳后排两根焊柱同步向前移 10 mm，前排焊柱和后面板卡侬开孔保持原位。
@@ -48,9 +54,9 @@ https://github.com/user-attachments/assets/dce9f5f5-06c0-40cd-9869-ffda51dd3125
 
 ![背面铭牌丝印图样，含白色 LUMEN、TÜV、CE 和 Made in China](./docs/images/07-node-8port-v22-rear-nameplate-detail.png)
 
-**主板 PCB 布局**
+**主板 PCB 布局 · 已增加 TPM 认证模块**
 
-![仓库所附硬件工程的主板 PCB 布局](./docs/images/04-onpc-node-mainboard-pcb-layout.webp)
+![含 SLB9670 认证模块的 NODE 主板 PCB 布局](./docs/images/04-onpc-node-mainboard-pcb-layout.webp)
 
 **样机上电实拍**
 
