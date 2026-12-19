@@ -122,4 +122,4 @@ NODE 采用飞凌嵌入式 **FETMX6Q-C** 核心板，属于 FETMX6X-C 系列。�
 
 ## 交流群
 
-[加入流民公社 Telegram 交流群](https://t.me/+mGVyv-TOj7k0YjM1)
+[加入流民公社 Telegram 交流群](https://t.me/+mGVyv-TOj7k0YjM1)，固件只在交流群更新和发布，目前正在处理整机证书。
